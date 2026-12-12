@@ -1,119 +1,92 @@
-# 💫 Nilam El Amrani
+# Hi, I'm Nilam El Amrani 👋
 
-<table>
-  <tr>
-    <td style="vertical-align: top; width: 70%;">
+**PhD researcher in AI & Robotics** · ENSA Fès, Université Sidi Mohamed Ben Abdellah (Morocco) · LISA Lab
 
-<p align="center">
-<em>
-PhD Researcher in Robotics & Artificial Intelligence  
-focused on Human-Centered AI, Healthcare Robotics, and Multimodal Intelligent Systems
-</em>
-</p>
+I build **human-centred assistive robots for healthcare**: robots that perceive people through several modalities, reason with LLM-based agents, and act safely within limits set by clinicians.
 
----
+📍 Fès, Morocco · 🌍 Open to research collaborations and visiting research stays
 
-## 🧠 About Me
-
-I am a PhD student at ENSA Fes working on **hybrid AI–robotic systems for personalized assistance and monitoring in smart healthcare environments**.
-
-My work focuses on combining:
-- Robotics and control systems  
-- Machine learning and deep learning  
-- Cognitive and psychological modeling  
-- Multimodal perception (vision, gaze, behavior, context)  
-- Human-centered intelligent systems for healthcare  
+[![Email](https://img.shields.io/badge/Email-nilamelamrani%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:nilamelamrani@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nilam--el--amrani-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nilam-el-amrani)
+[![Medium](https://img.shields.io/badge/Medium-@nilamelamrani-12100E?logo=medium&logoColor=white)](https://medium.com/@nilamelamrani)
 
 ---
 
-## 🔬 Research Interests
+## 🔬 PhD research
 
-- Human-centered and socially assistive robotics  
-- Hybrid AI systems (symbolic + learning-based approaches)  
-- Human–Robot Interaction (HRI)  
-- Multimodal perception and behavioral modeling  
-- Cognitive and affective state estimation  
-- AI for healthcare monitoring and assistive systems  
-- Ethical and trustworthy AI in real-world deployment  
+**Thesis:** *Hybrid AI robotic systems for personalised assistance and monitoring in smart healthcare environments*
+(supervisor: Pr. Zakaria Chalh)
 
----
+I'm working towards a **home-assistance robot** that:
 
+- 👁️ **Perceives** the user through voice, camera and sensors, with gaze and head pose as one attention cue among several
+- 🧠 **Reasons** with a local LLM agent (RAG and multimodal context)
+- ✅ **Checks** every action against the treatment plan set by the patient's doctor, so the robot follows and reminds but never prescribes
+- 🔁 **Personalises** its behaviour from user feedback
+- 🤖 **Acts** through ROS 2 (Nav2, MoveIt2)
 
-  
-
-<p align="right">
-  <img src="./profile.png" width="220" />
-</p>
-
-  </tr>
-</table>
+**Research interests:** socially assistive robotics · human–robot interaction · multimodal perception · cognitive and affective state estimation · hybrid (symbolic + learning) AI · trustworthy AI for healthcare
 
 ---
 
-## 🌐 Connect with me
+## 📄 Publications
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nilam-el-amrani)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@nilamelamrani)
-
----
-
-## 💻 Technical Stack
-
-### 🤖 Robotics & AI
-![ROS 2](https://img.shields.io/badge/ROS2-%230A0FF9.svg?style=flat&logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-%231A1A1A.svg?style=flat&logo=gazebo&logoColor=white)
-![MoveIt](https://img.shields.io/badge/MoveIt-4B8BBE?style=flat&logo=ros&logoColor=white)
-![SLAM](https://img.shields.io/badge/SLAM-Robotics-informational?style=flat)
-![OpenCV](https://img.shields.io/badge/OpenCV-%23000000.svg?style=flat&logo=opencv&logoColor=white)
-
-### 💻 Programming
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-
-### 🧠 Data & AI Systems
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-%23000000.svg?style=flat&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
-
-### 🔧 Hardware & Tools
-![Raspberry Pi](https://img.shields.io/badge/RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=flat&logo=blender&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
+- **IEEE ECAI 2026** (Bucharest): vision-based AI robotic system for worker safety in data centres · [code](https://github.com/46orionis/SmartSecurity)
+- **ICAM 2024** (Taza): conversational robot in Moroccan Darija with object recognition
 
 ---
 
-## 📊 GitHub Stats
+## 🛠️ Selected projects
 
+### 🤖 Human–robot interaction & healthcare
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=46orionis&theme=github_dar)
+| Project | What it is | Stack |
+|---|---|---|
+| **Pepper for early ADHD screening** | Pepper runs games and a purpose-built diagnostic dialogue with children, lowering anxiety and helping them self-report more accurately | Pepper, Choregraphe |
+| **Darija conversational robot** | Robot that converses in Moroccan Darija and recognises objects (ICAM 2024) | Python, CV, speech |
+| **SanadAI** | Pregnancy support platform built on LLaMA 3.2 (group project) | LLM, RAG, Python |
+| **SoulSerenity** | App that reads the user's emotional state and situation and suggests fitting Quran verses. **Finalist (top 20 of 300 projects from 50 countries)** at the first Technical Quran Forum | Fine-tuned Mistral Instruct, Figma |
+| **EmoTech** | Facial-expression emotion recognition from LBP and LPQ texture features | MATLAB, ML, image processing |
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=46orionis&show_icons=true&theme=github_dark&hide_border=true&title_color=c4b5fd&text_color=e5e7eb&icon_color=c4b5fd)
+### 🦾 Robotics, vision & intelligent agents
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=46orionis&layout=compact&theme=github_dark&hide_border=true&title_color=c4b5fd&text_color=e5e7eb)
-## 📈 Contribution Activity
+| Project | What it is | Stack |
+|---|---|---|
+| **MosaicBot** | Robotic arm that sorts leftover Fassi mosaic pieces by colour and shape, so artisans in the Fes medina can reuse them | Lynxmotion AL5D, Raspberry Pi 3, OpenCV, Python |
+| [**Adaptive Fuzzy Game**](https://github.com/46orionis/Fuzzy-Logic) | Fuzzy-logic agent that reaches a goal while avoiding a monster that moves every step, within a limited step budget | MATLAB, fuzzy logic |
+| **Smart Car** | Real-time obstacle detection and avoidance on a manually driven car, with safety tasks given top priority | Arduino, FreeRTOS, sensors |
+| **Tech-Grip** | Building and programming a KS0520 robotic arm, from design to testing | Arduino, mobile robotics |
+| **Maze Master** | 3D-printed mecanum-wheel robot that explores unknown spaces with a flood-fill algorithm and ultrasonic sensors: a first step towards small search robots for post-disaster sites such as earthquake rubble | Arduino, ultrasonic sensors, SolidWorks, 3D printing |
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=46orionis&theme=tokyo-night&hide_border=true)
+<details>
+<summary>Earlier projects (software & hardware)</summary>
+
+- [**16-bit processor**](https://github.com/46orionis/VHDLProject): CPU, ALU, registers and control unit in VHDL, simulated for FPGA
+- **Smart Museum**: interactive exhibits with Arduino sensors and actuators
+- [**ManaGenie**](https://github.com/46orionis/Managenie): desktop app for professors (courses, grades, enrolment, attendance), Java OOP
+- **BeatHub**: social platform for music fans (HTML, CSS, JavaScript, MySQL)
+- **Swirl Technologies**: management system for electronics stores (Java Swing, MySQL)
+- **Electro-Innovation**: business plan for a robot-automated electronics distribution company (Jira, project management)
+
+</details>
+
 ---
 
-## 🔝 Contributions
+## 💻 Skills
 
-- Robotics and AI system prototypes (ROS 2 based)  
-- Multimodal behavioral and cognitive modeling pipelines  
-- Computer vision and human interaction analysis tools  
-- Experimental AI systems for healthcare applications  
-
----
-
-## 📫 Contact
-
-- LinkedIn: https://www.linkedin.com/in/nilam-el-amrani  
-- Email: nilamelamrani@gmail.com  
-- Medium: https://medium.com/@nilamelamrani  
+**Robotics:** ROS 2 · Nav2 · MoveIt2 · Gazebo · SLAM · Pepper (Choregraphe) · robotic arms · Raspberry Pi · Arduino · FreeRTOS
+**AI / ML:** PyTorch · TensorFlow · OpenCV · LLMs, fine-tuning & RAG · multimodal agents · fuzzy logic (MATLAB)
+**Programming:** Python · C · C++ · Java · VHDL · SQL · Git
+**Other:** SolidWorks · Blender · Figma
 
 ---
+
+## 🎓 Teaching & training
+
+- Teaching experience:
+-  **C programming**
+- **ROS 2**
+- Training :
+- MAIR Bootcamp (May 2026)
+
+🗣️ French (C2) · Arabic · English  · Spanish(B2)
